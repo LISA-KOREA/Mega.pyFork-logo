@@ -1,1 +1,0 @@
-# Mega.pyFork-logo
